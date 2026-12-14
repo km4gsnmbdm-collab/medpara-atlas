@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Giun đũa",
+    "latin": "Ascaris lumbricoides",
+    "group": "Giun tròn",
+    "morph": "Trứng thụ tinh thường hình bầu dục, vỏ dày; lớp áo albumin sần sùi nếu còn nguyên.",
+    "specimen": "Phân",
+    "method": "Soi phân trực tiếp, kỹ thuật tập trung",
+    "cycle": "Người nuốt trứng có ấu trùng; ấu trùng di chuyển qua gan, phổi rồi trở về ruột non.",
+    "case": "Bệnh nhi đau bụng, soi phân thấy trứng vỏ dày có lớp áo sần sùi.",
+    "question": "Tác nhân phù hợp nhất?",
+    "options": [
+      "Giun tóc",
+      "Giun đũa",
+      "Giun kim",
+      "Sán dây"
+    ],
+    "answer": "2",
+    "images": [
+      {
+        "file": "GIUN DUA.jpeg",
+        "caption": "Tiêu bản giun đũa – cần xác nhận dạng hình thể"
+      },
+      {
+        "file": "Trứng lép.jpeg",
+        "caption": "TRỨNG LÉP"
+      },
+      {
+        "file": "trương thành.jpeg",
+        "caption": "CON TRƯỞNG THÀNH"
+      }
+    ],
+    "cycleImages": [
+      {
+        "file": "chu trinh phat trien.jpeg",
+        "caption": "CHU TRÌNH PHÁT TRIỂN"
+      }
+    ],
+    "videos": []
+  },
+  {
+    "name": "Sán dây",
+    "latin": "Taenia spp.",
+    "group": "Sán dây",
+    "images": [
+      {
+        "file": "SAN DAI.jpeg",
+        "caption": "Tiêu bản sán dây – cần xác nhận dạng hình thể"
+      }
+    ],
+    "morph": "Trứng có phôi sáu móc và lớp vỏ phôi có vân tia. Không phân biệt loài Taenia chỉ bằng hình thái trứng.",
+    "specimen": "Phân, đốt sán",
+    "method": "Soi phân, khảo sát đốt sán",
+    "cycle": "Nhiễm sán trưởng thành khi ăn thịt chứa nang ấu trùng chưa nấu chín.",
+    "cycleImages": [],
+    "videos": [],
+    "case": "Bệnh nhân thải đốt sán trong phân.",
+    "question": "Có thể phân biệt sán dây bò và lợn chỉ bằng hình thái trứng không?",
+    "options": [
+      "Có",
+      "Không"
+    ],
+    "answer": "2"
+  }
+]
