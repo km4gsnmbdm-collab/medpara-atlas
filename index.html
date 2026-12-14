@@ -5,77 +5,503 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MEDPARA ATLAS</title>
+
 <style>
+* {
+    box-sizing: border-box;
+}
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background: #f0f7f7;
+    background: #eef5f5;
+    color: #24363b;
 }
 header {
     background: #006b70;
     color: white;
-    padding: 30px;
+    padding: 35px 20px;
     text-align: center;
 }
+nav {
+    background: #004f54;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    display: inline-block;
+}
+nav a:hover {
+    text-decoration: underline;
+}
 main {
+    max-width: 1250px;
+    margin: auto;
     padding: 25px;
 }
 section {
     background: white;
-    padding: 20px;
-    margin: 15px 0;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #0000000d;
+    scroll-margin-top: 20px;
+}
+h2 {
+    color: #006b70;
+    border-bottom: 2px solid #d5e8e8;
+    padding-bottom: 12px;
+}
+h3 {
+    color: #006b70;
+}
+.atlas-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+.atlas-image {
+    width: 100%;
     border-radius: 10px;
+    cursor: zoom-in;
+}
+.caption {
+    text-align: center;
+    color: #647777;
+    font-size: 14px;
+}
+.info {
+    background: #f1f8f8;
+    border-left: 4px solid #008080;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    line-height: 1.7;
+}
+.info h3 {
+    margin-top: 0;
+}
+.clinical {
+    background: #f4f8fc;
+    padding: 20px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+.option {
+    display: block;
+    margin: 12px 0;
+}
+button {
+    background: #006b70;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover {
+    background: #004f54;
+}
+details {
+    background: #f0f7f7;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #006b70;
+}
+video {
+    max-width: 100%;
+    border-radius: 10px;
+}
+#search {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #aacccc;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+#zoom {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000000e8;
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+    cursor: zoom-out;
+}
+#zoom img {
+    max-width: 95%;
+    max-height: 90vh;
+    object-fit: contain;
+}
+footer {
+    background: #004f54;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+@media(max-width: 700px) {
+    .atlas-grid {
+        grid-template-columns: 1fr;
+    }
+    main {
+        padding: 12px;
+    }
+    section {
+        padding: 16px;
+    }
 }
 </style>
 </head>
+
 <body>
+
 <header>
     <h1>MEDPARA ATLAS</h1>
-    <h2>ATLAS SỐ KÝ SINH TRÙNG Y HỌC</h2>
-    <p>Thư viện hình ảnh nhận diện ký sinh trùng</p>
+    <h2 style="color:white;border:0;">
+        ATLAS SỐ KÝ SINH TRÙNG Y HỌC
+    </h2>
+    <p>Hình ảnh - Nhận diện - Thực hành - Lâm sàng</p>
 </header>
+
+<nav>
+    <a href="#giun-tron">Giun tròn</a>
+    <a href="#san-la">Sán lá</a>
+    <a href="#san-day">Sán dây</a>
+    <a href="#don-bao">Đơn bào</a>
+    <a href="#sot-ret">Sốt rét</a>
+    <a href="#tiet-tuc">Tiết túc</a>
+</nav>
+
 <main>
-    
-<section>
-    <h2>1. Giun tròn</h2>
 
-    <h3>Giun đũa</h3>
-    <p><i>Ascaris lumbricoides</i></p>
+<input id="search"
+placeholder="Tìm kiếm tên ký sinh trùng..."
+oninput="searchAtlas()">
 
+<!-- GIUN DUA -->
+
+<section id="giun-tron" class="parasite">
+
+<h2>01. GIUN ĐŨA</h2>
+<p><i>Ascaris lumbricoides</i></p>
+
+<div class="atlas-grid">
+
+<div>
     <img src="GIUN%20DUA.jpeg"
-         width="350"
-         style="max-width:100%; border-radius:8px;"
-         alt="Giun đũa">
+         class="atlas-image"
+         alt="Tiêu bản giun đũa"
+         onclick="zoomImage(this.src)">
+
+    <p class="caption">
+        Hình ảnh tiêu bản giun đũa
+        - Nhấn vào ảnh để phóng to
+    </p>
+</div>
+
+<div>
+
+<div class="info">
+<h3>ĐẶC ĐIỂM NHẬN DIỆN</h3>
+<strong>Trứng thụ tinh còn nguyên lớp áo:</strong>
+<ul>
+    <li>Hình tròn hoặc bầu dục.</li>
+    <li>Kích thước 45–75 × 35–50 µm.</li>
+    <li>Vỏ dày, thường có màu vàng nâu.</li>
+    <li>Lớp albumin bên ngoài sần sùi.</li>
+</ul>
+<strong>Trứng không thụ tinh:</strong>
+<ul>
+    <li>Thường dài hơn trứng thụ tinh.</li>
+    <li>Chứa các hạt không đều bên trong.</li>
+</ul>
+</div>
+
+<div class="info">
+<h3>BỆNH PHẨM</h3>
+Phân.
+</div>
+
+<div class="info">
+<h3>VỊ TRÍ KÝ SINH</h3>
+Giun trưởng thành ký sinh ở ruột non.
+</div>
+
+<div class="info">
+<h3>KỸ THUẬT XÉT NGHIỆM</h3>
+Soi phân trực tiếp, kỹ thuật tập trung
+trứng hoặc Kato-Katz.
+</div>
+
+</div>
+</div>
+
+<details>
+<summary>CHU KỲ PHÁT TRIỂN</summary>
+<p>
+Người nuốt phải trứng có ấu trùng.
+Ấu trùng thoát khỏi trứng tại ruột,
+di chuyển qua gan, tim, phổi,
+sau đó lên đường hô hấp và được nuốt
+trở lại ruột non để phát triển
+thành giun trưởng thành.
+</p>
+</details>
+
+<details>
+<summary>VIDEO VÀ HÌNH ĐỘNG</summary>
+<p>Đang cập nhật video tiêu bản.</p>
+</details>
+
+<h3>TÌNH HUỐNG LÂM SÀNG</h3>
+
+<div class="clinical">
+
+<p>
+Bệnh nhi 8 tuổi thường xuyên đau bụng
+quanh rốn và ăn uống kém. Xét nghiệm
+phân phát hiện trứng hình bầu dục,
+vỏ dày, lớp albumin sần sùi.
+</p>
+
+<strong>
+Câu hỏi: Ký sinh trùng phù hợp nhất là gì?
+</strong>
+
+<label class="option">
+<input type="radio" name="q1" value="A">
+A. Trichuris trichiura
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="B">
+B. Ascaris lumbricoides
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="C">
+C. Enterobius vermicularis
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="D">
+D. Taenia spp.
+</label>
+
+<button onclick="checkAnswer('q1','B','result1')">
+Kiểm tra đáp án
+</button>
+
+<p id="result1"></p>
+
+</div>
 </section>
 
-    <section><h2>2. Sán lá</h2></section>
-    
-<section>
-    <h2>3. Sán dây</h2>
+<!-- SAN LA -->
 
-    <h3>Sán dây</h3>
-    <p><i>Taenia spp.</i></p>
-
-    <img src="SAN%20DAI.jpeg"
-         width="350"
-         style="max-width:100%; border-radius:8px;"
-         alt="Sán dây">
+<section id="san-la" class="parasite">
+<h2>02. SÁN LÁ</h2>
+<p>Đang cập nhật hình ảnh và nội dung.</p>
 </section>
 
-    <section><h2>4. Đơn bào</h2></section>
-    <section><h2>5. Ký sinh trùng sốt rét</h2></section>
-    <section><h2>6. Tiết túc y học</h2></section>
+<!-- SAN DAY -->
 
-<section>
-    <h2>Thư viện hình ảnh ký sinh trùng</h2>
+<section id="san-day" class="parasite">
 
-    <img src="IMG_7919.jpeg" width="300">
+<h2>03. SÁN DÂY</h2>
+<p><i>Taenia spp.</i></p>
 
-    <img src="IMG_7920.jpeg" width="300">
+<div class="atlas-grid">
 
-    <img src="IMG_7921.jpeg" width="300">
+<div>
+<img src="SAN%20DAI.jpeg"
+     class="atlas-image"
+     alt="Tiêu bản sán dây"
+     onclick="zoomImage(this.src)">
 
+<p class="caption">
+Hình ảnh tiêu bản sán dây
+- Nhấn vào ảnh để phóng to
+</p>
+</div>
+
+<div>
+
+<div class="info">
+<h3>ĐẶC ĐIỂM NHẬN DIỆN TRỨNG</h3>
+<ul>
+    <li>Hình tròn hoặc gần tròn.</li>
+    <li>Kích thước khoảng 30–35 µm.</li>
+    <li>Vỏ dày có các vân tia.</li>
+    <li>Phôi bên trong có sáu móc.</li>
+</ul>
+</div>
+
+<div class="info">
+<h3>BỆNH PHẨM</h3>
+Phân, đốt sán thải ra ngoài.
+</div>
+
+<div class="info">
+<h3>VỊ TRÍ KÝ SINH</h3>
+Sán trưởng thành ký sinh ở ruột non.
+</div>
+
+<div class="info">
+<h3>LƯU Ý NHẬN DIỆN</h3>
+Không thể phân biệt trứng sán dây bò
+và sán dây lợn chỉ dựa vào hình thái
+trứng dưới kính hiển vi.
+</div>
+
+</div>
+</div>
+
+<details>
+<summary>CHU KỲ PHÁT TRIỂN</summary>
+<p>
+Người nhiễm sán dây trưởng thành khi
+ăn thịt bò hoặc thịt lợn chứa nang
+ấu trùng chưa được nấu chín.
+</p>
+</details>
+
+<details>
+<summary>VIDEO VÀ HÌNH ĐỘNG</summary>
+<p>Đang cập nhật video tiêu bản.</p>
+</details>
+
+<h3>TÌNH HUỐNG LÂM SÀNG</h3>
+
+<div class="clinical">
+
+<p>
+Bệnh nhân có tiền sử ăn thịt bò tái,
+phát hiện các đốt sán trong phân.
+Soi phân thấy trứng hình cầu,
+vỏ dày có vân tia.
+</p>
+
+<strong>
+Câu hỏi: Có thể xác định chính xác loài
+sán dây chỉ dựa vào hình thái trứng không?
+</strong>
+
+<label class="option">
+<input type="radio" name="q2" value="A">
+A. Có
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="B">
+B. Không
+</label>
+
+<button onclick="checkAnswer('q2','B','result2')">
+Kiểm tra đáp án
+</button>
+
+<p id="result2"></p>
+
+</div>
 </section>
+
+<section id="don-bao" class="parasite">
+<h2>04. ĐƠN BÀO</h2>
+<p>Đang cập nhật.</p>
+</section>
+
+<section id="sot-ret" class="parasite">
+<h2>05. KÝ SINH TRÙNG SỐT RÉT</h2>
+<p>Đang cập nhật.</p>
+</section>
+
+<section id="tiet-tuc" class="parasite">
+<h2>06. TIẾT TÚC Y HỌC</h2>
+<p>Đang cập nhật.</p>
+</section>
+
 </main>
+
+<div id="zoom" onclick="closeZoom()">
+<img id="zoom-img" alt="Ảnh phóng to">
+</div>
+
+<footer>
+<p><strong>MEDPARA ATLAS</strong></p>
+<p>Atlas số hình ảnh nhận diện ký sinh trùng y học</p>
+<p>Tài liệu phục vụ giảng dạy và học tập.</p>
+</footer>
+
+<script>
+
+function zoomImage(src) {
+    document.getElementById("zoom-img").src = src;
+    document.getElementById("zoom").style.display = "flex";
+}
+
+function closeZoom() {
+    document.getElementById("zoom").style.display = "none";
+}
+
+document.addEventListener("keydown", function(e) {
+    if(e.key === "Escape") closeZoom();
+});
+
+function checkAnswer(name, correct, resultId) {
+    const selected = document.querySelector(
+        'input[name="' + name + '"]:checked'
+    );
+    const result = document.getElementById(resultId);
+
+    if (!selected) {
+        result.style.color = "#b36b00";
+        result.textContent = "Vui lòng chọn đáp án.";
+        return;
+    }
+
+    if (selected.value === correct) {
+        result.style.color = "green";
+        result.textContent = "Chính xác!";
+    } else {
+        result.style.color = "red";
+        result.textContent =
+            "Chưa chính xác. Đáp án đúng là " + correct;
+    }
+}
+
+function normalizeText(text) {
+    return text.toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d");
+}
+
+function searchAtlas() {
+    const query = normalizeText(
+        document.getElementById("search").value
+    );
+
+    document.querySelectorAll(".parasite")
+        .forEach(function(section) {
+            section.style.display =
+                normalizeText(section.textContent)
+                .includes(query) ? "" : "none";
+        });
+}
+
+</script>
+
 </body>
 </html>
