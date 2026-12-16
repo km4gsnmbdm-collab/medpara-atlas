@@ -18,16 +18,16 @@
     "answer": "2",
     "images": [
       {
-        "file": "GIUN DUA.jpeg",
-        "caption": "Tiêu bản giun đũa – cần xác nhận dạng hình thể"
-      },
-      {
-        "file": "Trứng lép.jpeg",
-        "caption": "TRỨNG LÉP"
+        "file": "atlas-d3ace144-69bb-4409-b442-2edeba4920f8-GIUN_DUA_DIEN_HINH.jpg",
+        "caption": "Ascaris lumbricoides ova (Trứng điển hình)",
+        "magnification": "40X",
+        "source": "Internet"
       },
       {
         "file": "trương thành.jpeg",
-        "caption": "CON TRƯỞNG THÀNH"
+        "caption": "Ascaris lumbricoides adult",
+        "source": "Internet",
+        "magnification": "Photo"
       }
     ],
     "cycleImages": [
@@ -36,7 +36,64 @@
         "caption": "CHU TRÌNH PHÁT TRIỂN"
       }
     ],
-    "videos": []
+    "videos": [
+      {
+        "file": "atlas-7f9916d3-fab9-42b9-8993-7bdd46c2ce03-My_Video.mp4",
+        "caption": "Thử nghiệm",
+        "magnification": "40X",
+        "source": "Internet"
+      }
+    ],
+    "stages": [
+      {
+        "images": [
+          {
+            "file": "atlas-aee8c34d-dbc9-4ab8-b36a-eeae88897c67-GIUN_DUA_DIEN_HINH.jpg",
+            "caption": "GIUN DUA DIEN HINH.jpg",
+            "magnification": "40X",
+            "source": "Internet"
+          }
+        ],
+        "stage": "Ascaris lumbricoides ova (Trứng điển hình)",
+        "size": "20x30",
+        "color": "Vàng",
+        "shape": "Bầu dục",
+        "outer": "Dày, sần sùi",
+        "inner": "Nhân phân tán",
+        "sign": "Lớp Albumin "
+      },
+      {
+        "images": [
+          {
+            "file": "atlas-a20d3900-2e65-4b64-a8e1-023a6849bbe5-GIUN_DUA_LEP.jpg",
+            "caption": "GIUN DUA LEP.jpg"
+          }
+        ],
+        "stage": "Ascaris lumbricoides ova (Trứng lép)",
+        "size": "30X40",
+        "color": "Vàng nâu",
+        "shape": "Bầu dục",
+        "outer": "Sần sùi",
+        "inner": "Đám tế bào",
+        "sign": "Không"
+      }
+    ],
+    "cases": [
+      {
+        "case": "Bệnh nhi đau bụng, soi phân thấy trứng vỏ dày có lớp áo sần sùi.",
+        "question": "Tác nhân phù hợp nhất?",
+        "options": [
+          "Giun tóc",
+          "Giun đũa",
+          "Giun kim",
+          "Sán dây"
+        ],
+        "answer": "2"
+      }
+    ],
+    "site": "Ruột non",
+    "transmission": "Tiêu hoá",
+    "references": "Internet"
   },
   {
     "name": "Sán dây",
